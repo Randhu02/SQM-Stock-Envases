@@ -64,7 +64,8 @@ const productosItem = {
     "Sacos vacíos NPC Fertybase * 25Kg": 39,
     "Sacos vacíos Ultrasol Color Rosa * 25Kg": 40,
     "Sacos vacíos Ultrasol Color Amarillo * 25Kg": 41,
-    "Sacos vacíos Ultrasol Color Verde * 25Kg": 42
+    "Sacos vacíos Ultrasol Color Verde * 25Kg": 42,
+    "Sacos vacíos Ultrasol K por 25kg - NUEVA PRESENTACION": 43
 };
 
 // ==================== STOCK INICIAL AL 31/01/2026 ====================
@@ -110,7 +111,8 @@ const stockInicialSQM = {
     39: 40,   // Sacos vacíos NPC Fertybase * 25Kg
     40: 5,    // Sacos vacíos Ultrasol Color Rosa * 25Kg
     41: 10,   // Sacos vacíos Ultrasol Color Amarillo * 25Kg
-    42: 10    // Sacos vacíos Ultrasol Color Verde * 25Kg
+    42: 10,   // Sacos vacíos Ultrasol Color Verde * 25Kg
+    43: 0     // Sacos vacíos Ultrasol K por 25kg - NUEVA PRESENTACION
 };
 
 // Función para inicializar stock inicial si está vacío
